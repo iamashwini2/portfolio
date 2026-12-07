@@ -206,3 +206,30 @@ p { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* About Section - Text Only */
+
+#about .about-layout {
+  display: block;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+#about .about-copy {
+  text-align: center;
+  width: 100%;
+}
+
+#about .about-copy h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+
+#about .about-copy p {
+  color: #a3a3a3;
+  font-size: 1rem;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}

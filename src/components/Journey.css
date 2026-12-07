@@ -1,0 +1,189 @@
+/* Scoped styles: Experience and Education only. */
+.journey-section { --j-bg:#101010; --j-line:#303030; --j-muted:#b4b4b4; color:#fff; }
+.journey-section .journey-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
+.journey-section .journey-card { min-width:0; background:var(--j-bg); border:1px solid var(--j-line); border-radius:22px; overflow:hidden; transition:border-color .25s,box-shadow .25s; }
+.journey-section .journey-card:hover { border-color:#727272; box-shadow:0 14px 36px #0005; }
+.journey-section .journey-intern { padding:28px; display:flex; flex-direction:column; gap:12px; }
+.journey-section .journey-subtitle { font-size:clamp(1.4rem,3vw,1.85rem); display:flex; align-items:center; gap:12px; margin:0 0 20px; }
+.journey-section .journey-top { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:6px; }
+.journey-section .journey-icon { width:52px;height:52px; flex-shrink:0; display:inline-grid; place-items:center; font-size:1.4rem; background:#1c1c1c; border:1px solid #383838; border-radius:15px; }
+.journey-section .journey-tag { border:1px solid #424242; border-radius:999px; padding:5px 12px; font-size:.78rem; color:#e5e5e5; font-weight:600; }
+.journey-section .journey-card h3 { font-size:clamp(1.25rem,2vw,1.6rem); margin:0 0 3px; line-height:1.3; }
+.journey-section .journey-card p,.journey-feature p,.journey-events-heading p { color:var(--j-muted); line-height:1.7; font-size:.96rem; }
+.journey-section .journey-org { display:flex; align-items:center; gap:8px; color:#e1e1e1!important; font-weight:600; margin-bottom:2px; }
+.journey-section .journey-org svg { flex-shrink:0; }
+.journey-section .journey-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+.journey-section .journey-intern .journey-actions { margin-top:auto; padding-top:10px; }
+.journey-section .journey-link { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:44px; padding:9px 15px; border:1px solid #414141; border-radius:10px; background:transparent; color:#fff; font-size:.83rem; font-weight:650; text-decoration:none; cursor:pointer; transition:background .2s,color .2s,transform .2s; }
+.journey-section .journey-link:hover { background:#282828; transform:translateY(-2px); }
+.journey-section .journey-primary { background:#fff; color:#111; border-color:#fff; }
+.journey-section .journey-primary:hover { background:#dedede; color:#111; }
+.journey-section .journey-feature { display:grid; grid-template-columns:1.25fr .75fr; align-items:center; gap:30px; padding:clamp(24px,4vw,44px); border:1px solid #444; border-radius:25px; margin:44px 0 60px; background:linear-gradient(125deg,#1b1b1b,#0c0c0c 70%); }
+.journey-section .journey-feature h3 { margin:16px 0 12px; font-size:clamp(1.65rem,3.5vw,2.65rem); }
+.journey-section .journey-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; text-align:center; border:1px solid #3b3b3b; padding:20px 12px; border-radius:16px; }
+.journey-section .journey-stats small { grid-column:1/-1; color:var(--j-muted); font-size:.7rem; }
+.journey-section .journey-stats strong { display:block; font-size:clamp(1.4rem,3vw,2.2rem); font-weight:800; line-height:1.3; }
+.journey-section .journey-stats span { display:block; font-size:.74rem; color:var(--j-muted); }
+.journey-section .journey-events-heading .journey-subtitle { margin-bottom:8px; }
+.journey-section .journey-filters { display:flex; flex-wrap:wrap; gap:9px; margin:24px 0; }
+.journey-section .journey-filters button { border:1px solid #373737; background:#121212; color:#ddd; font:inherit; font-size:.88rem; border-radius:999px; padding:9px 17px; cursor:pointer; transition:background .2s,color .2s; }
+.journey-section .journey-filters button[aria-pressed=true],.journey-section .journey-filters button:hover { background:#fff; color:#111; }
+.journey-section .journey-event { display:flex; flex-direction:column; }
+.journey-section .journey-cover { width:100%; aspect-ratio:16/9; position:relative; overflow:hidden; border:0; background:#171717; padding:0; display:block; }
+.journey-section button.journey-cover { cursor:zoom-in; }
+.journey-section .journey-cover img { width:100%;height:100%;object-fit:cover;transition:transform .5s; }
+.journey-section .journey-cover:hover img { transform:scale(1.04); }
+.journey-section .journey-cover > span { position:absolute; bottom:12px; right:12px; display:flex; gap:7px; align-items:center; border:1px solid #555; background:#111d; color:#fff; border-radius:999px; padding:5px 12px; font-size:.72rem; }
+.journey-section .journey-cover-empty { display:grid; place-items:center; background:radial-gradient(ellipse at center,#303030,#111 70%); color:#ddd; }
+.journey-section .journey-cover-empty > svg { font-size:4.3rem; }
+.journey-section .journey-event-body { display:flex; flex-direction:column; flex:1; gap:12px; padding:24px; }
+.journey-section .journey-meta { display:inline-flex; align-items:center; gap:7px; font-size:.77rem; color:#b4b4b4; }
+.journey-section .journey-tags { display:flex; flex-wrap:wrap; gap:8px; margin:4px 0; }
+.journey-section .journey-tags span { font-size:.76rem; color:#ddd; background:#171717; border:1px solid #383838; padding:4px 10px; border-radius:7px; }
+.journey-section .journey-event-body .journey-actions { margin-top:auto; padding-top:10px; }
+.journey-section .journey-thumbs { display:flex; gap:8px; }
+.journey-section .journey-thumbs button { width:76px; height:58px; padding:0; border:1px solid #555; border-radius:8px; overflow:hidden; background:#111; cursor:zoom-in; }
+.journey-section .journey-thumbs img { width:100%; height:100%; object-fit:cover; }
+.journey-section .journey-news { display:flex; gap:20px; align-items:flex-start; margin-top:28px; padding:28px; }
+.journey-section .journey-news h3 { margin:8px 0; }
+.journey-section .journey-dialog { position:fixed; inset:0; margin:auto; padding:18px; width:min(900px,92vw); max-height:90vh; overflow:auto; color:#fff; background:#141414; border:1px solid #4a4a4a; border-radius:18px; }
+.journey-section .journey-dialog::backdrop { background:#000d; backdrop-filter:blur(6px); }
+.journey-section .journey-dialog-header,.journey-section .journey-dialog-footer { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 0; }
+.journey-section .journey-dialog img { display:block; width:100%; max-height:65vh; object-fit:contain; background:#080808; }
+.journey-section .journey-dialog button { display:grid; place-items:center; width:44px;height:44px; border:1px solid #555; background:#202020; color:#fff; border-radius:10px; cursor:pointer; }
+.journey-section .journey-dialog button:disabled { opacity:.35; cursor:default; }
+.journey-section :is(a,button):focus-visible { outline:2px solid white; outline-offset:3px; }
+@media(max-width:760px){ .journey-section .journey-grid,.journey-section .journey-feature { grid-template-columns:1fr; } .journey-section .journey-event-body,.journey-section .journey-intern { padding:20px; } .journey-section .journey-feature { margin:32px 0 44px; gap:22px; } .journey-section .journey-news { padding:20px; flex-direction:column; } }
+@media(prefers-reduced-motion:reduce){ .journey-section *, .journey-section *::before,.journey-section *::after { transition:none!important; animation:none!important; } .journey-section .journey-link:hover,.journey-section .journey-cover:hover img { transform:none; } }
+
+/* New WordPress community layout; existing Education styles remain intact. */
+.journey-section .wp-heading {text-align:center;margin:68px auto 28px;max-width:680px;}
+.journey-section .wp-heading h3,.journey-section .wp-archive h3 {font-size:clamp(1.85rem,4vw,2.85rem);line-height:1.15;font-weight:800;margin:16px 0 10px;letter-spacing:-.035em;}
+.journey-section .wp-heading p,.journey-section .wp-archive-intro p,.journey-section .wp-detail-heading p,.journey-section .wp-detail-copy {color:var(--j-muted);line-height:1.65;}
+.journey-section .wp-feature-card {display:flex;flex-direction:column;}
+.journey-section .wp-cover {aspect-ratio:16/9;overflow:hidden;background:#171717;}
+.journey-section .wp-cover img {display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s ease;}
+.journey-section .wp-feature-card:hover .wp-cover img {transform:scale(1.045);}
+.journey-section .wp-empty-cover {height:100%;display:grid;place-content:center;justify-items:center;gap:12px;color:#aaa;background:radial-gradient(ellipse at center,#292929,#111 75%);}
+.journey-section .wp-empty-cover svg {font-size:3rem;color:#ddd;}
+.journey-section .wp-feature-body {display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:clamp(20px,3vw,32px);flex:1;}
+.journey-section .wp-feature-body h3 {font-size:clamp(1.5rem,3vw,2.25rem);font-weight:800;letter-spacing:-.025em;}
+.journey-section .wp-feature-body .journey-actions {margin-top:auto;padding-top:12px;width:100%;}
+.journey-section .wp-feature-body .journey-actions .journey-primary {flex:1;}
+.journey-section .wp-impact {width:100%;margin:12px 0 0;}
+.journey-section .wp-impact strong {color:#fff;}
+.journey-section .wp-badge-grid {max-width:740px;margin:0 auto;}
+.journey-section .wp-badge-card {text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;padding:24px 14px;}
+.journey-section .wp-badge-card h3 {font-size:clamp(1rem,2vw,1.3rem);}
+.journey-section .wp-badge-card p {font-size:.85rem;}
+.journey-section .wp-badge-icon {width:60px;height:60px;display:grid;place-items:center;border-radius:50%;font-size:1.65rem;transition:transform .3s ease;}
+.journey-section .wp-photo-badge {background:#25152a;color:#e879f9;}
+.journey-section .wp-translation-badge {background:#2c1522;color:#f472b6;}
+.journey-section .wp-badge-card:hover .wp-badge-icon {transform:translateY(-4px) rotate(-7deg);}
+.journey-section .wp-archive {overflow:hidden;border:1px solid #333;border-radius:24px;background:#101010;margin:48px 0 0;padding:30px 0;}
+.journey-section .wp-archive-intro {padding:0 20px 24px;text-align:center;max-width:720px;margin:auto;}
+.journey-section .wp-strip {overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);margin:10px 0;}
+.journey-section .wp-track {display:flex;width:max-content;animation:wp-marquee 48s linear infinite;}
+.journey-section .wp-track-reverse {animation-direction:reverse;animation-duration:54s;}
+.journey-section .wp-track-group {display:flex;flex:none;gap:12px;padding-right:12px;}
+.journey-section .wp-track img,.journey-section .wp-single-memory img {display:block;width:160px;height:110px;object-fit:cover;border:1px solid #444;border-radius:10px;transition:transform .25s ease;flex:none;}
+.journey-section .wp-track img:hover {transform:scale(1.035);}
+.journey-section .wp-strip:hover .wp-track,.journey-section .wp-paused .wp-track {animation-play-state:paused;}
+@keyframes wp-marquee {to {transform:translateX(-50%);}}
+.journey-section .wp-archive-actions {display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:22px 20px 0;}
+.journey-section .wp-pause {font-size:.76rem;}
+.journey-section .wp-single-memory {display:flex;justify-content:center;}
+.journey-section .wp-no-photos {padding:20px;text-align:center;color:var(--j-muted);border:1px dashed #444;border-radius:12px;margin:12px 20px;}
+.journey-section.wp-detail-page {min-height:100vh;background:#0c0c0c;padding-top:36px;}
+.journey-section .wp-detail-nav {display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:48px;flex-wrap:wrap;}
+.journey-section .wp-detail-brand {font-size:1.4rem;font-weight:800;}
+.journey-section .wp-detail-heading {max-width:850px;margin:0 auto 28px;text-align:center;}
+.journey-section .wp-detail-heading h1 {font-size:clamp(2.15rem,6vw,4rem);font-weight:800;line-height:1.1;letter-spacing:-.04em;margin:18px 0 12px;}
+.journey-section .wp-detail-heading p svg {display:inline;vertical-align:middle;}
+.journey-section .wp-detail-cover {max-width:850px;margin:0 auto 26px;overflow:hidden;border:1px solid #383838;border-radius:20px;}
+.journey-section .wp-detail-cover .wp-cover {aspect-ratio:16/8;}
+.journey-section .wp-detail-cover .wp-cover img {object-fit:contain;background:#101010;}
+.journey-section.wp-detail-page .wp-impact {max-width:850px;margin:auto;}
+.journey-section .wp-detail-subtitle {font-size:clamp(1.45rem,3vw,2rem);font-weight:750;margin:40px 0 16px;}
+.journey-section .wp-gallery-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
+.journey-section .wp-gallery-tile {position:relative;display:block;border:1px solid #393939;border-radius:12px;aspect-ratio:4/3;overflow:hidden;background:#111;padding:0;cursor:zoom-in;}
+.journey-section .wp-gallery-tile img {width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+.journey-section .wp-gallery-tile:hover img {transform:scale(1.06);}
+.journey-section .wp-gallery-zoom {position:absolute;bottom:9px;right:9px;background:#111d;color:#fff;border-radius:8px;padding:7px;display:grid;place-items:center;}
+.journey-section .wp-fit {align-self:flex-start;}
+.journey-section .wp-detail-actions {margin:28px 0;}
+.journey-section .wp-detail-end {border-top:1px solid #333;margin-top:44px;padding-top:22px;}
+@media(max-width:760px){.journey-section .wp-feature-grid {grid-template-columns:1fr;}.journey-section .wp-badge-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}.journey-section .wp-gallery-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}.journey-section .wp-track img,.journey-section .wp-single-memory img {width:132px;height:92px;}.journey-section .wp-heading {margin-top:46px;}.journey-section .wp-feature-body .journey-actions .journey-link {width:100%;}.journey-section .wp-archive-actions .journey-link {width:100%;}.journey-section .wp-detail-nav {margin-bottom:28px;}}
+@media(prefers-reduced-motion:reduce){.journey-section .wp-strip {overflow-x:auto;mask-image:none;}.journey-section .wp-track {animation:none;}.journey-section .wp-track-group:nth-child(2) {display:none;}.journey-section .wp-feature-card:hover img,.journey-section .wp-gallery-tile:hover img,.journey-section .wp-badge-card:hover .wp-badge-icon,.journey-section .wp-track img:hover {transform:none;}}
+
+/* Moving photographs without duplication */
+
+.journey-section .wp-strip {
+  overflow: hidden;
+  container-type: inline-size;
+  margin: 12px 0;
+}
+
+.journey-section .wp-track {
+  display: flex;
+  gap: 14px;
+  width: max-content;
+  margin-inline: auto;
+  animation: uniquePhotoMove 12s ease-in-out infinite alternate;
+}
+
+.journey-section .wp-track-reverse {
+  animation-direction: alternate-reverse;
+  animation-duration: 14s;
+}
+
+.journey-section .wp-track img {
+  width: 160px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.journey-section .wp-track img:hover {
+  transform: scale(1.05);
+}
+
+.journey-section .wp-strip:hover .wp-track,
+.journey-section .wp-paused .wp-track {
+  animation-play-state: paused;
+}
+
+@keyframes uniquePhotoMove {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(
+      min(-24px, calc(100cqw - 100%))
+    );
+  }
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+  .journey-section .wp-track img {
+    width: 125px;
+    height: 90px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .journey-section .wp-track {
+    animation: none;
+  }
+
+  .journey-section .wp-strip {
+    overflow-x: auto;
+  }
+}
