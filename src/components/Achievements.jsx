@@ -49,7 +49,7 @@ function Achievements() {
   return (
     <section
       id="achievements"
-      className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white py-20"
+      className="min-h-screen bg-theme-page text-theme py-20 transition-theme"
     >
       <div className="max-w-6xl mx-auto px-6">
         {/* Section Title */}
@@ -94,11 +94,12 @@ function Achievements() {
                     group
                     overflow-hidden
                     rounded-3xl
-                    bg-white/10
+                    bg-theme-card
                     backdrop-blur-lg
-                    border border-white/20
-                    shadow-2xl
+                    border border-theme-border
+                    shadow-theme
                     cursor-pointer
+                    transition-theme
                   "
                   onClick={() =>
                     setSelectedCertificate({
@@ -122,11 +123,11 @@ function Achievements() {
 
                   {/* Content */}
                   <div className="p-6">
-                    <h3 className="text-xl font-semibold mb-2">
+                    <h3 className="text-xl font-semibold mb-2 text-theme">
                       {cert.title}
                     </h3>
 
-                    <p className="text-slate-300">
+                    <p className="text-theme-muted">
                       view certificate
                     </p>
                   </div>
@@ -159,7 +160,7 @@ function Achievements() {
           <motion.div
             className="
               fixed inset-0 z-50
-              bg-black/90
+              bg-theme-surface/95
               flex items-center justify-center
               p-4
             "
@@ -181,8 +182,8 @@ function Achievements() {
                 className="
                   w-full
                   rounded-2xl
-                  shadow-2xl
-                  border border-white/20
+                  shadow-theme
+                  border border-theme-border
                 "
               />
 
@@ -190,7 +191,7 @@ function Achievements() {
                 {selectedCertificate.title}
               </h3>
 
-              <p className="text-center text-slate-400 mt-2">
+              <p className="text-center text-theme-muted mt-2">
                 Click anywhere to close
               </p>
             </motion.div>

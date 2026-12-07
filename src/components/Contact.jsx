@@ -20,12 +20,13 @@ function ContactCard({ icon, title, value, link, index }) {
         rounded-3xl
         p-8
         text-center
-        bg-white/10
+        bg-theme-card
         backdrop-blur-xl
-        border border-white/20
-        shadow-[0_20px_60px_rgba(0,0,0,0.5)]
+        border border-theme-border
+        shadow-theme
         transition-all duration-300
         overflow-hidden
+        transition-theme
       "
     >
       {/* Glow Background */}
@@ -40,8 +41,7 @@ function ContactCard({ icon, title, value, link, index }) {
       {/* Floating light orb */}
       <div className="
         absolute -top-10 left-1/2 -translate-x-1/2
-        w-28 h-28 bg-white/10 blur-3xl rounded-full
-        opacity-30
+        w-28 h-28 bg-theme-card blur-3xl rounded-full
       " />
 
       <div className="relative z-10">
@@ -57,7 +57,7 @@ function ContactCard({ icon, title, value, link, index }) {
           {title}
         </h3>
 
-        <p className="text-sm text-slate-300 break-words">
+        <p className="text-sm text-theme-muted break-words">
           {value}
         </p>
       </div>
@@ -90,7 +90,7 @@ function Contact() {
   return (
     <section
       id="contact"
-      className="min-h-screen bg-slate-950 text-white py-24"
+      className="min-h-screen bg-theme-page text-theme py-24 transition-theme"
     >
       <div className="max-w-5xl mx-auto px-6">
 

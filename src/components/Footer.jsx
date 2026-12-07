@@ -2,10 +2,10 @@ import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 function Footer() {
   return (
-    <footer className="bg-slate-950 text-white py-8">
+    <footer className="bg-theme-surface text-theme py-8 transition-theme">
       <div className="max-w-6xl mx-auto px-6 text-center">
 
-        <h3 className="text-xl font-semibold">
+        <h3 className="text-xl font-semibold text-theme">
           Ashwini
         </h3>
 
@@ -15,7 +15,7 @@ function Footer() {
             href="https://github.com/iamashwini2"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-blue-400 transition"
+            className="hover:text-accent transition"
           >
             <FaGithub />
           </a>
@@ -24,21 +24,21 @@ function Footer() {
             href="https://www.linkedin.com/in/ashwini-a3506437a"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-blue-400 transition"
+            className="hover:text-accent transition"
           >
             <FaLinkedin />
           </a>
 
           <a
             href="mailto:ashwini6830@gmail.com?subject=Portfolio Contact"
-            className="hover:text-blue-400 transition"
+            className="hover:text-accent transition"
           >
             <FaEnvelope />
           </a>
 
         </div>
 
-        <p className="text-slate-500 mt-6">
+        <p className="text-theme-muted mt-6">
           © 2026 Ashwini. All Rights Reserved.
         </p>
 

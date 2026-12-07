@@ -22,3 +22,18 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Duplicate portfolio folder
+/portfolio/
+
+# Dependencies and build files
+node_modules/
+dist/
+
+# Private information
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.vercel/
